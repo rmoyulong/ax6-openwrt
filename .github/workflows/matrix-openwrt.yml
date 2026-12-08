@@ -18,7 +18,7 @@ env:
   #默认源码
   CORE_URL: https://github.com/AgustinLorenzo/openwrt
   #源码版本
-  CORE_BRANCH: main_nss
+  CORE_BRANCH: main_nss_wifi_julius
   CORE_IP: 192.168.31.1
   CORE_PW: password
   ################################
