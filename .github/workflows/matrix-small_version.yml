@@ -70,7 +70,7 @@ jobs:
           - config_type: AgustinLorenzo
             CORE_URL: https://github.com/AgustinLorenzo/openwrt
             #源码版本
-            CORE_BRANCH: main_nss
+            CORE_BRANCH: main_nss_wifi_julius
             # 删除不兼容的插件 -- remove 目录 不执行: false 已经执行cd openwrt
             CORE_remove: Scripts/setup1.sh
             CORE_header: header/qualcommax_ipq807x_DEVICE_redmi_ax6-stock-small-openwrt.config
