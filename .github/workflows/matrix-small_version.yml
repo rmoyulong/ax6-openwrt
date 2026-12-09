@@ -68,7 +68,7 @@ jobs:
             CORE_header: header/qualcommax_ipq807x_DEVICE_redmi_ax6-stock-small.config
           # ---- King-Of-Knights/openwrt ----
           - config_type: King-Of-Knights
-            CORE_URL:https://github.com/King-Of-Knights/openwrt-6.x
+            CORE_URL: https://github.com/King-Of-Knights/openwrt-6.x
             ################################
             #前置补丁 没有执行cd openwrt 在【更新订阅源】前执行
             CORE_patch: patch/openwrt-ax6.sh
