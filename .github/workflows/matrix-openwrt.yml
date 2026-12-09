@@ -16,9 +16,9 @@ env:
   CORE_NAME: Redmi-AX6
   CORE_THEME: material
   #默认源码
-  CORE_URL: https://github.com/AgustinLorenzo/openwrt
+  CORE_URL: https://github.com/King-Of-Knights/openwrt-6.x
   #源码版本
-  CORE_BRANCH: main_nss_wifi_julius
+  CORE_BRANCH: main
   CORE_IP: 192.168.31.1
   CORE_PW: password
   ################################
