@@ -16,14 +16,19 @@ env:
   CORE_NAME: Redmi-AX6
   CORE_THEME: material
   #默认源码
-  CORE_URL: https://github.com/King-Of-Knights/openwrt-6.x
+  #CORE_URL: https://github.com/King-Of-Knights/openwrt-6.x
   #源码版本
-  CORE_BRANCH: main
+  #CORE_BRANCH: main
+  #默认源码
+  CORE_URL: https://github.com/davinyue/lienol-openwrt
+  #源码版本
+  CORE_BRANCH: 25.12  
   CORE_IP: 192.168.31.1
   CORE_PW: password
   ################################
   #前置补丁 没有执行cd openwrt 在【更新订阅源】前执行
-  CORE_patch: patch/openwrt-ax6.sh
+  #CORE_patch: patch/openwrt-ax6.sh
+  CORE_patch: patch/false
   ################################
   #后置补丁 没有执行cd openwrt  在【更新订阅源】后执行
   CORE_patch_after: patch/false
